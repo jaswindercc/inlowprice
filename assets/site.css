@@ -133,6 +133,8 @@ details[open ] summary::after{content:"–"}details p{padding:0 18px 16px;color:
 .cando{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
 @media(max-width:860px){.cando{grid-template-columns:1fr 1fr}}@media(max-width:560px){.cando{grid-template-columns:1fr}}
 .do{background:var(--bg2);border-radius:15px;padding:22px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+@media(max-width:560px){.duo{grid-template-columns:1fr}}
 .do b{display:block;font-size:1.05rem}
 .do p{color:var(--ink2);font-size:.94rem;margin-top:6px}
 .pricestrip{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:28px;margin-top:44px;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
