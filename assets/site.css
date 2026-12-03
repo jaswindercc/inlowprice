@@ -57,7 +57,8 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;background:color-mix(in srgb,v
 .track b{color:var(--amber-d)}
 @keyframes scroll{to{transform:translateX(-50%)}}
 /* SECTIONS */
-section{padding:72px 0 8px}
+section{padding:72px 0}
+main section:nth-of-type(even){background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .label{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);text-align:center}
 section h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:900;text-align:center;margin-top:10px}
 .sub{text-align:center;color:var(--ink2);margin:12px auto 0;max-width:36em}
