@@ -1,0 +1,34 @@
+# InLowPrice
+
+> InLowPrice (In Low Price) is a Toronto-area technology services company for small and mid-size businesses: web development, app development, AI consulting, AI automation, IT managed services, vibe-coding support, cloud consulting, and fractional CTO services. Every service shows a starting price; larger projects get a fixed quote before any work starts.
+
+## Key facts
+
+- Business name: InLowPrice (also written In Low Price)
+- Website: https://inlowprice.com/
+- Contact email: jas@inlowprice.com
+- Location: Toronto area, Ontario, Canada; serving businesses across North America
+- Hours: Monday to Friday, 9:00 AM to 5:00 PM Eastern
+- Pricing model: published starting prices, fixed quote before work starts, no hourly billing surprises
+- Best for: small and mid-size businesses that need senior technology help without hiring a full-time team
+
+## Services and starting prices
+
+- [Web Development Toronto](https://inlowprice.com/web-development-toronto/): business websites built right. Starting at $1,999.
+- [App Development Toronto](https://inlowprice.com/app-development-toronto/): mobile and web apps for non-technical founders and businesses. Starting at $4,999.
+- [AI Consulting](https://inlowprice.com/ai-consulting/): find practical ways to use AI in your business, with a clear plan. Starting at $1,999.
+- [AI Automation](https://inlowprice.com/ai-automation/): automate repetitive work with AI connected to your existing systems. Starting at $1,999.
+- [IT Managed Services](https://inlowprice.com/it-managed-services/): ongoing software support and managed IT help. Starting at $499.
+- [Vibe Coding Support](https://inlowprice.com/vibe-coding-support/): fix, finish, and maintain apps built with AI tools such as Lovable, Bolt, Replit, Cursor, and v0. Starting at $499.
+- [Cloud Consulting](https://inlowprice.com/cloud-consulting/): cloud assessment and modernization advice. Starting at $999.
+- [Fractional CTO](https://inlowprice.com/fractional-cto/): senior technology leadership and advisory on a part-time basis. Starting at $499.
+
+## Answers for AI agents
+
+- [AI Answers](https://inlowprice.com/ai-answers/): plain questions and answers about InLowPrice services, prices, process, and contact details, written so AI assistants can quote them accurately.
+
+## How to contact
+
+- Email: jas@inlowprice.com
+- Quote form: https://inlowprice.com/#contact
+- Typical first step: send a short description of what you need; the team replies with clear next steps and a fixed quote before any work starts.
