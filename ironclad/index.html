@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WXQ4R9VB36"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WXQ4R9VB36');
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>IRONCLAD — Premium B2B Shopify Theme for Industrial Suppliers, Wholesalers &amp; Distributors</title>
@@ -219,5 +228,13 @@ footer{border-top:1px solid #1e293b;padding:38px 0;color:var(--muted);font-size:
 <span>© IRONCLAD by InLowPrice · Premium B2B Shopify theme</span>
 <span><a href="https://inlowprice.com/ironclad/docs/">Docs</a> · <a href="https://inlowprice.com/ironclad/support/">Support</a> · <a href="https://payhip.com/b/fbdAh">Buy — $49</a> · <a href="/">inlowprice.com</a></span>
 </div></footer>
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a || typeof gtag !== 'function') return;
+    if (a.href.indexOf('payhip.com') !== -1) gtag('event', 'buy_now_click', {link_url: a.href});
+    else if (a.href.indexOf('testa-becdtl3e.myshopify.com') !== -1) gtag('event', 'demo_click', {link_url: a.href});
+  });
+</script>
 </body>
 </html>
