@@ -1,191 +1,223 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IRONCLAD Theme | Premium B2B Shopify Theme</title>
-  <meta name="description" content="IRONCLAD is a premium B2B Shopify theme for industrial suppliers, wholesalers, and distributors. Built for bulk orders, tiered pricing, dark/light mode, and Shopify CMS customization.">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="shortcut icon" href="/favicon.svg">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="/assets/email-protect.js" defer></script>
-  <style>
-    :root { color-scheme: dark; }
-    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
-    .brand-bg { background-color: #0F172A; }
-    .brand-accent { color: #F59E0B; }
-    .brand-accent-bg { background-color: #F59E0B; }
-    .feature-border { border-color: rgba(245, 158, 11, 0.15); }
-    .placeholder-card { background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.12)); }
-    .link-pill { border: 1px solid rgba(255,255,255,0.14); }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRONCLAD — Premium B2B Shopify Theme for Industrial Suppliers, Wholesalers &amp; Distributors</title>
+<meta name="description" content="IRONCLAD is a premium B2B Shopify theme for industrial suppliers, wholesalers and distributors. 29 sections, technical specs, SKU and stock display, bulk pricing tiers, request-a-quote and trade accounts. $49, one-time. Live demo inside.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="shortcut icon" href="/favicon.svg">
+<meta property="og:title" content="IRONCLAD — Premium B2B Shopify Theme">
+<meta property="og:description" content="Built for industrial suppliers, wholesalers & distributors. Bulk pricing, request a quote, trade accounts. $49 one-time.">
+<meta property="og:image" content="https://inlowprice.com/ironclad/assets/cover.jpg">
+<meta property="og:type" content="product">
+<script src="/assets/email-protect.js" defer></script>
+<style>
+:root{--bg:#070d1a;--panel:#0f172a;--panel2:#111c33;--line:rgba(245,158,11,.22);--amber:#f59e0b;--amber2:#fbbf24;--green:#10b981;--text:#f8fafc;--muted:#a8b3c7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(7,13,26,.92);backdrop-filter:blur(10px);border-bottom:1px solid #1e293b}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px}.diamond{width:38px;height:38px;border:1px solid var(--amber);border-radius:9px;display:grid;place-items:center;background:rgba(245,158,11,.1)}
+.diamond i{width:13px;height:13px;background:var(--amber2);transform:rotate(45deg);display:block}
+.logo small{display:block;letter-spacing:.32em;color:var(--muted);font-size:11px}.logo b{font-size:17px}
+.links{display:flex;gap:26px;align-items:center;color:#cbd5e1;font-size:15px;flex-wrap:wrap}.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:15px 30px;font-weight:700;font-size:16px;transition:.2s}
+.btn-buy{background:linear-gradient(135deg,var(--amber2),var(--amber));color:#111827;box-shadow:0 14px 34px rgba(245,158,11,.35)}
+.btn-buy:hover{transform:translateY(-2px);box-shadow:0 20px 42px rgba(245,158,11,.45)}
+.btn-ghost{border:1px solid #334155;background:rgba(15,23,42,.7);color:#fff}.btn-ghost:hover{border-color:var(--amber)}
+.btn-sm{padding:10px 22px;font-size:14px}
+.hero{position:relative;overflow:hidden;padding:76px 0 64px;background:radial-gradient(900px 420px at 50% -80px,rgba(245,158,11,.22),transparent 65%),linear-gradient(180deg,#0b1528,var(--bg))}
+.hero{text-align:center}
+.badge{display:inline-flex;gap:9px;align-items:center;border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:999px;padding:8px 18px;color:#fde68a;font-size:14px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+h1{font-size:clamp(36px,6vw,66px);line-height:1.06;margin:26px auto 18px;max-width:920px;letter-spacing:-.02em}
+h1 .amber{color:var(--amber2)}
+.sub{color:var(--muted);font-size:clamp(17px,2.4vw,21px);max-width:760px;margin:0 auto}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:34px 0 14px}
+.price-note{color:var(--muted);font-size:14px}.price-note b{color:#fff}
+.demo-pass{display:inline-block;margin-top:10px;border:1px dashed var(--line);border-radius:10px;padding:8px 16px;color:#fde68a;font-size:14px;background:rgba(245,158,11,.06)}
+.hero-shot{margin:48px auto 0;max-width:1040px;border:1px solid #263449;border-radius:20px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.55)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1040px;margin:26px auto 0}
+.stat{background:var(--panel);border:1px solid #1e293b;border-radius:16px;padding:20px 12px}
+.stat b{font-size:30px;color:var(--amber2);display:block}.stat span{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+section{padding:74px 0}
+.kicker{color:var(--amber2);letter-spacing:.28em;text-transform:uppercase;font-size:12px;font-weight:700;text-align:center}
+h2{font-size:clamp(28px,4.4vw,44px);text-align:center;margin:12px auto 14px;max-width:820px;line-height:1.15}
+.lead{color:var(--muted);text-align:center;max-width:720px;margin:0 auto 44px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid #1e293b;border-radius:18px;padding:28px}
+.card:hover{border-color:var(--line)}
+.card .ic{font-size:28px;margin-bottom:12px}.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+figure{margin:0;background:var(--panel);border:1px solid #1e293b;border-radius:18px;overflow:hidden}
+figure img{width:100%;height:auto}
+figcaption{padding:14px 18px;color:var(--muted);font-size:14px}figcaption b{color:#fff}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split h2{text-align:left;margin-left:0}.split .kicker{text-align:left}
+.checks{list-style:none;padding:0;margin:22px 0}.checks li{padding:9px 0 9px 34px;position:relative;color:#dbe4f3}
+.checks li::before{content:"✓";position:absolute;left:0;top:8px;width:23px;height:23px;border-radius:50%;background:rgba(16,185,129,.16);color:var(--green);display:grid;place-items:center;font-weight:800;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:var(--panel);border:1px solid #1e293b;border-radius:18px;padding:26px}
+.step b.num{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--amber2),var(--amber));color:#111827;display:grid;place-items:center;font-size:18px;margin-bottom:14px}
+.step h3{margin:0 0 6px}.step p{margin:0;color:var(--muted);font-size:15px}
+.buybox{max-width:760px;margin:0 auto;background:linear-gradient(180deg,#16233f,var(--panel));border:1px solid var(--line);border-radius:24px;padding:46px 40px;text-align:center;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.buybox .amount{font-size:64px;font-weight:900;line-height:1}.buybox .amount small{font-size:20px;color:var(--muted);font-weight:600}
+.buybox ul{list-style:none;padding:0;margin:26px auto;text-align:left;max-width:440px;color:#dbe4f3}
+.buybox li{padding:7px 0 7px 30px;position:relative}.buybox li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.faq{max-width:820px;margin:0 auto}
+details{background:var(--panel);border:1px solid #1e293b;border-radius:14px;padding:20px 24px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;font-size:17px}details p{color:var(--muted);margin:12px 0 0}
+.final{text-align:center;background:radial-gradient(800px 360px at 50% 0,rgba(245,158,11,.18),transparent 65%)}
+footer{border-top:1px solid #1e293b;padding:38px 0;color:var(--muted);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot a:hover{color:#fff}
+@media(max-width:900px){.grid,.who{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid,.who,.gallery,.steps{grid-template-columns:1fr}.links{gap:16px}section{padding:52px 0}.buybox{padding:36px 24px}}
+</style>
 </head>
-<body class="bg-slate-950 text-slate-100">
-  <div class="min-h-screen">
-    <header class="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/95 backdrop-blur-md">
-      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-        <a href="/ironclad/" class="flex items-center gap-3 text-white">
-          <div class="w-10 h-10 rounded-md bg-amber-500/10 border border-amber-500 flex items-center justify-center">
-            <div class="w-3 h-3 bg-amber-400 rotate-45"></div>
-          </div>
-          <div>
-            <p class="text-sm uppercase tracking-[0.3em] text-slate-400">IRONCLAD</p>
-            <p class="text-base font-semibold">Shopify Theme</p>
-          </div>
-        </a>
-        <nav class="hidden md:flex items-center gap-8 text-slate-300">
-          <a href="/ironclad/" class="hover:text-white">Home</a>
-          <a href="/ironclad/docs/" class="hover:text-white">Docs</a>
-          <a href="/ironclad/support/" class="hover:text-white">Support</a>
-          <a href="#pricing" class="rounded-full border border-amber-500 px-4 py-2 text-sm font-semibold text-amber-400 hover:bg-amber-500/10">Theme Store</a>
-        </nav>
-      </div>
-    </header>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="/ironclad/"><span class="diamond"><i></i></span><span><small>IRONCLAD</small><b>Shopify Theme</b></span></a>
+<nav class="links">
+<a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="https://inlowprice.com/ironclad/docs/">Docs</a><a href="https://inlowprice.com/ironclad/support/">Support</a>
+<a class="btn btn-buy btn-sm" href="https://payhip.com/b/fbdAh">Buy — $49</a>
+</nav></div></header>
 
-    <main>
-      <section class="relative overflow-hidden brand-bg py-20 sm:py-28">
-        <div class="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_top,_rgba(245,158,11,0.16),_transparent_40%)]"></div>
-        <div class="mx-auto max-w-7xl px-6 relative z-10">
-          <div class="grid gap-12 justify-items-center">
-            <div class="space-y-8 max-w-3xl text-center">
-              <div class="inline-flex items-center gap-3 rounded-full border border-amber-500/30 bg-white/5 px-4 py-2 text-sm text-amber-100">
-                <span class="h-2 w-2 rounded-full bg-amber-400"></span>
-                B2B Shopify theme for industrial suppliers, wholesalers & distributors
-              </div>
-              <h1 class="text-4xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl">IRONCLAD — premium B2B Shopify theme for modern industrial trade.</h1>
-              <p class="max-w-2xl text-lg leading-8 text-slate-300">A premium B2B Shopify theme built for industrial suppliers, wholesalers, and commercial distributors. Designed for bulk ordering, tiered pricing, purchase orders, dark/light mode, and full Shopify CMS control.</p>
-              <div class="flex flex-col gap-4 sm:flex-row sm:items-center">
-                <a href="#pricing" class="inline-flex items-center justify-center rounded-full bg-amber-500 px-8 py-4 text-sm font-semibold text-slate-950 shadow-2xl shadow-amber-500/20 transition hover:bg-amber-400">Available on Shopify Theme Store</a>
-                <a href="/ironclad/docs/" class="inline-flex items-center justify-center rounded-full border border-slate-700 bg-slate-900/80 px-8 py-4 text-sm font-semibold text-slate-100 transition hover:border-amber-400 hover:text-white">Read Docs</a>
-              </div>
-              <div class="grid gap-3 rounded-3xl border border-slate-800 bg-slate-900/60 p-6 sm:grid-cols-3">
-                <div>
-                  <p class="text-sm uppercase tracking-[0.3em] text-slate-400">Theme type</p>
-                  <p class="mt-2 text-xl font-semibold text-white">B2B</p>
-                </div>
-                <div>
-                  <p class="text-sm uppercase tracking-[0.3em] text-slate-400">Performance</p>
-                  <p class="mt-2 text-xl font-semibold text-white">85+ Lighthouse</p>
-                </div>
-                <div>
-                  <p class="text-sm uppercase tracking-[0.3em] text-slate-400">Accessibility</p>
-                  <p class="mt-2 text-xl font-semibold text-white">100 score</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+<main>
+<div class="hero"><div class="wrap">
+<span class="badge"><i></i> Premium B2B Shopify theme — industrial · wholesale · distribution</span>
+<h1>The Shopify theme built for <span class="amber">bulk buyers</span>, not browsers.</h1>
+<p class="sub">IRONCLAD gives industrial suppliers, wholesalers and distributors the storefront trade customers expect: technical specs, SKU &amp; stock at a glance, bulk pricing tiers, request-a-quote and trade accounts — ready out of the box.</p>
+<div class="cta">
+<a class="btn btn-buy" href="https://payhip.com/b/fbdAh">Buy Now — $49</a>
+<a class="btn btn-ghost" href="https://testa-becdtl3e.myshopify.com" target="_blank" rel="noopener">▶ Live Demo</a>
+</div>
+<p class="price-note"><b>$49 one-time.</b> No subscription. Instant download.</p>
+<span class="demo-pass">Demo password: <b>ironclad</b></span>
+<div class="hero-shot"><img src="assets/cover.jpg" alt="IRONCLAD B2B Shopify theme — industrial storefront homepage"></div>
+<div class="stats">
+<div class="stat"><b>29</b><span>Sections</span></div>
+<div class="stat"><b>25</b><span>Templates</span></div>
+<div class="stat"><b>$49</b><span>One-time</span></div>
+<div class="stat"><b>1</b><span>Store licence</span></div>
+</div>
+</div></div>
 
-      <section class="bg-slate-950/95 py-20 sm:py-24">
-        <div class="mx-auto max-w-7xl px-6">
-          <div class="text-center mb-14">
-            <p class="text-sm uppercase tracking-[0.35em] text-amber-400/80">Key Features</p>
-            <h2 class="mt-4 text-3xl font-black text-white sm:text-4xl">Designed for high-volume B2B stores.</h2>
-          </div>
-          <div class="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
-            <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 transition hover:border-amber-400/50 hover:bg-slate-900">
-              <p class="text-sm uppercase tracking-[0.3em] text-amber-300">B2B Focus</p>
-              <h3 class="mt-4 text-2xl font-semibold text-white">Wholesale-ready commerce</h3>
-              <p class="mt-3 text-slate-400">Bulk ordering, tiered pricing, PO number support, price lists, customer groups, and commercial checkout flows.</p>
-            </article>
-            <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 transition hover:border-amber-400/50 hover:bg-slate-900">
-              <p class="text-sm uppercase tracking-[0.3em] text-amber-300">Theme Control</p>
-              <h3 class="mt-4 text-2xl font-semibold text-white">Shopify CMS ready</h3>
-              <p class="mt-3 text-slate-400">Configure every page, section, and product display directly in the Shopify Theme Editor—no code required.</p>
-            </article>
-            <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 transition hover:border-amber-400/50 hover:bg-slate-900">
-              <p class="text-sm uppercase tracking-[0.3em] text-amber-300">Performance</p>
-              <h3 class="mt-4 text-2xl font-semibold text-white">Fast, responsive, accessible</h3>
-              <p class="mt-3 text-slate-400">Fully responsive design with mobile-first layouts, 100 accessibility score, and strong performance foundations.</p>
-            </article>
-            <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 transition hover:border-amber-400/50 hover:bg-slate-900">
-              <p class="text-sm uppercase tracking-[0.3em] text-amber-300">Dark / Light</p>
-              <h3 class="mt-4 text-2xl font-semibold text-white">Built-in theme modes</h3>
-              <p class="mt-3 text-slate-400">Dark and light mode support for modern stores and polished presentation on every device.</p>
-            </article>
-            <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 transition hover:border-amber-400/50 hover:bg-slate-900">
-              <p class="text-sm uppercase tracking-[0.3em] text-amber-300">Translation</p>
-              <h3 class="mt-4 text-2xl font-semibold text-white">Translation-ready</h3>
-              <p class="mt-3 text-slate-400">Designed for multi-language stores with Shopify translation support and international business use cases.</p>
-            </article>
-            <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 transition hover:border-amber-400/50 hover:bg-slate-900">
-              <p class="text-sm uppercase tracking-[0.3em] text-amber-300">Support</p>
-              <h3 class="mt-4 text-2xl font-semibold text-white">Dedicated theme support</h3>
-              <p class="mt-3 text-slate-400">Get fast help from InLowPrice Corporation and access full documentation for setup and customization.</p>
-            </article>
-          </div>
-        </div>
-      </section>
+<section id="features"><div class="wrap">
+<p class="kicker">Why IRONCLAD</p>
+<h2>Everything a trade store needs. Nothing it doesn’t.</h2>
+<p class="lead">Generic retail themes hide the details your buyers order by. IRONCLAD puts them front and centre.</p>
+<div class="grid">
+<div class="card"><div class="ic">📐</div><h3>Technical specs</h3><p>Specification tables on every product page, so engineers and buyers can verify fit before they order.</p></div>
+<div class="card"><div class="ic">🏷️</div><h3>SKU &amp; stock display</h3><p>SKU, inventory status and low-stock signals shown clearly — the way trade customers actually shop.</p></div>
+<div class="card"><div class="ic">📦</div><h3>Bulk pricing tiers</h3><p>Volume discount tiers and minimum-order messaging built into the product page. Bigger orders, fewer emails.</p></div>
+<div class="card"><div class="ic">🧾</div><h3>Request a quote</h3><p>A dedicated quote flow for large or custom orders, with tier guidance so buyers know what to expect.</p></div>
+<div class="card"><div class="ic">🤝</div><h3>Trade accounts</h3><p>Trade-account pages that speak to repeat B2B buyers — terms, volume pricing and account benefits.</p></div>
+<div class="card"><div class="ic">🧩</div><h3>29 sections, full CMS control</h3><p>Drag-and-drop sections, colours, typography and layout settings in the Shopify theme editor. No code needed.</p></div>
+</div>
+</div></section>
 
-      <section class="bg-slate-900/90 py-20 sm:py-24">
-        <div class="mx-auto max-w-7xl px-6">
-          <div class="text-center mb-12">
-            <p class="text-sm uppercase tracking-[0.35em] text-amber-400/80">Screenshots</p>
-            <h2 class="mt-4 text-3xl font-black text-white sm:text-4xl">Theme preview placeholders</h2>
-            <p class="mt-3 text-slate-400 max-w-2xl mx-auto">Real theme screenshots coming soon. These placeholder layouts show the polished visual direction and responsive experience.</p>
-          </div>
-          <div class="grid gap-6 lg:grid-cols-3">
-            <div class="placeholder-card rounded-[2rem] p-8 text-slate-300 shadow-lg shadow-black/20">
-              <div class="flex h-48 items-center justify-center rounded-3xl border border-slate-800 bg-slate-950">
-                <div class="space-y-4 text-center">
-                  <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-3xl bg-amber-500/15 text-amber-300">
-                    <svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M5 7v14h14V7M8 7V4h8v3"/></svg>
-                  </div>
-                  <p class="text-base font-semibold text-white">Homepage hero</p>
-                </div>
-              </div>
-              <p class="mt-5 text-sm text-slate-400">Built for industrial storefronts with bold hero messaging and conversion-focused sections.</p>
-            </div>
-            <div class="placeholder-card rounded-[2rem] p-8 text-slate-300 shadow-lg shadow-black/20">
-              <div class="flex h-48 items-center justify-center rounded-3xl border border-slate-800 bg-slate-950">
-                <div class="space-y-4 text-center">
-                  <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-3xl bg-amber-500/15 text-amber-300">
-                    <svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M7 7v14m10-14v14M3 14h18"/></svg>
-                  </div>
-                  <p class="text-base font-semibold text-white">Product details</p>
-                </div>
-              </div>
-              <p class="mt-5 text-sm text-slate-400">Tiered pricing, product variants, and industrial specs designed for B2B buyers.</p>
-            </div>
-            <div class="placeholder-card rounded-[2rem] p-8 text-slate-300 shadow-lg shadow-black/20">
-              <div class="flex h-48 items-center justify-center rounded-3xl border border-slate-800 bg-slate-950">
-                <div class="space-y-4 text-center">
-                  <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-3xl bg-amber-500/15 text-amber-300">
-                    <svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h10M9 21h6M12 3v18"/></svg>
-                  </div>
-                  <p class="text-base font-semibold text-white">Mobile & dark mode</p>
-                </div>
-              </div>
-              <p class="mt-5 text-sm text-slate-400">Responsive commerce layouts with a polished dark/light experience across devices.</p>
-            </div>
-          </div>
-        </div>
-      </section>
+<section id="screenshots" style="background:#0a1222"><div class="wrap">
+<p class="kicker">See it live</p>
+<h2>Real screens from the demo store</h2>
+<p class="lead">Click through the <a href="https://testa-becdtl3e.myshopify.com" target="_blank" rel="noopener" style="color:var(--amber2);font-weight:700">live demo</a> (password: <b>ironclad</b>) — homepage, catalog, product and quote pages, exactly as your customers will see them.</p>
+<div class="gallery">
+<figure><img src="assets/best-1.jpg" alt="IRONCLAD best sellers collection with prices, SKU and stock"><figcaption><b>Best sellers</b> — price, SKU and stock on every card</figcaption></figure>
+<figure><img src="assets/collection-1.jpg" alt="IRONCLAD product catalog with filters and sorting"><figcaption><b>Catalog</b> — filters and sorting for large ranges</figcaption></figure>
+<figure><img src="assets/product-1.jpg" alt="IRONCLAD product page with technical specifications"><figcaption><b>Product page</b> — technical specs buyers trust</figcaption></figure>
+<figure><img src="assets/product-2.jpg" alt="IRONCLAD bulk and trade pricing panel"><figcaption><b>Bulk &amp; trade pricing</b> — tiers on the product page</figcaption></figure>
+<figure><img src="assets/quote-1.jpg" alt="IRONCLAD request a quote page"><figcaption><b>Request a quote</b> — for large and custom orders</figcaption></figure>
+<figure><img src="assets/cover.jpg" alt="IRONCLAD homepage hero"><figcaption><b>Homepage</b> — industrial-grade first impression</figcaption></figure>
+</div>
+</div></section>
 
-      <section id="pricing" class="bg-slate-950 py-20 sm:py-24">
-        <div class="mx-auto max-w-5xl px-6 text-center">
-          <p class="text-sm uppercase tracking-[0.35em] text-amber-400/80">Pricing & availability</p>
-          <h2 class="mt-4 text-3xl font-black text-white sm:text-4xl">Available soon on the Shopify Theme Store.</h2>
-          <p class="mt-4 text-slate-400">Secure your IRONCLAD theme for enterprise-grade B2B storefronts with built-in Shopify CMS configuration and business-ready features.</p>
-          <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
-            <a href="#" class="inline-flex items-center justify-center rounded-full bg-amber-500 px-8 py-4 text-sm font-semibold text-slate-950 shadow-xl shadow-amber-500/20 transition hover:bg-amber-400">Shopify Theme Store</a>
-            <a href="/ironclad/docs/" class="inline-flex items-center justify-center rounded-full border border-slate-700 px-8 py-4 text-sm font-semibold text-slate-100 hover:border-amber-400 hover:text-white">Read Documentation</a>
-          </div>
-        </div>
-      </section>
-    </main>
+<section><div class="wrap">
+<p class="kicker">Who it’s for</p>
+<h2>Made for businesses that sell to businesses</h2>
+<p class="lead">If your customers order by SKU, quantity and spec — this theme was designed for you.</p>
+<div class="who">
+<div class="card"><div class="ic">🏭</div><h3>Industrial suppliers</h3><p>Tools, components, safety and MRO catalogs where specs and stock decide the order.</p></div>
+<div class="card"><div class="ic">🚚</div><h3>Wholesalers</h3><p>Volume pricing, minimums and quote requests without bolting on a pile of apps.</p></div>
+<div class="card"><div class="ic">🏗️</div><h3>Distributors</h3><p>Trade accounts and a professional catalog that makes repeat ordering effortless.</p></div>
+</div>
+</div></section>
 
-    <footer class="border-t border-slate-800 bg-slate-950 px-6 py-10 text-slate-500">
-      <div class="mx-auto flex max-w-7xl flex-col gap-8 text-sm sm:flex-row sm:items-center sm:justify-between">
-        <p>© 2026 InLowPrice Corporation. Theme support: <a href="#" class="email-link text-amber-400 hover:text-white" data-user="themes" data-domain="inlowprice.com"></a></p>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="/ironclad/docs/" class="hover:text-white">Docs</a>
-          <a href="/ironclad/support/" class="hover:text-white">Support</a>
-          <a href="#pricing" class="hover:text-white">Theme Store</a>
-        </div>
-      </div>
-    </footer>
-  </div>
+<section style="background:#0a1222"><div class="wrap split">
+<div>
+<p class="kicker">What you get</p>
+<h2>Instant download. Yours to install today.</h2>
+<ul class="checks">
+<li><b>ironclad.zip</b> — the complete Shopify theme, ready to upload</li>
+<li><b>README</b> — install steps, docs and support links</li>
+<li>29 sections · 25 templates · B2B settings built in</li>
+<li>Documentation: <a href="https://inlowprice.com/ironclad/docs/" style="color:var(--amber2)">inlowprice.com/ironclad/docs</a></li>
+<li>Support: <a href="https://inlowprice.com/ironclad/support/" style="color:var(--amber2)">inlowprice.com/ironclad/support</a></li>
+<li>One-store licence — use it on your Shopify store</li>
+</ul>
+<a class="btn btn-buy" href="https://payhip.com/b/fbdAh">Buy Now — $49</a>
+</div>
+<div class="hero-shot" style="margin:0"><img src="assets/product-1.jpg" alt="IRONCLAD product page detail"></div>
+</div></section>
+
+<section><div class="wrap">
+<p class="kicker">Install in minutes</p>
+<h2>From download to live store in 4 steps</h2>
+<p class="lead">No developer required. If you can upload a file, you can launch IRONCLAD.</p>
+<div class="steps">
+<div class="step"><b class="num">1</b><h3>Buy &amp; download</h3><p>Checkout securely and download ironclad.zip instantly.</p></div>
+<div class="step"><b class="num">2</b><h3>Upload to Shopify</h3><p>Online Store → Themes → Add theme → Upload zip file.</p></div>
+<div class="step"><b class="num">3</b><h3>Make it yours</h3><p>Logo, colours, menus and sections — all in the theme editor.</p></div>
+<div class="step"><b class="num">4</b><h3>Publish</h3><p>Preview, publish, and start taking trade orders.</p></div>
+</div>
+</div></section>
+
+<section style="background:#0a1222"><div class="wrap">
+<div class="buybox">
+<p class="kicker">Get IRONCLAD</p>
+<div class="amount">$49 <small>USD · one-time</small></div>
+<ul>
+<li>Complete B2B Shopify theme (zip download)</li>
+<li>29 sections · specs · SKU/stock · bulk tiers</li>
+<li>Request-a-quote &amp; trade account pages</li>
+<li>Docs + support included</li>
+<li>One-store licence</li>
+</ul>
+<a class="btn btn-buy" href="https://payhip.com/b/fbdAh" style="font-size:18px;padding:17px 42px">Buy Now — $49</a>
+<p class="price-note" style="margin-top:16px">Secure checkout via Payhip · Instant download after payment</p>
+<p class="price-note">Not sure yet? <a href="https://testa-becdtl3e.myshopify.com" target="_blank" rel="noopener" style="color:var(--amber2);font-weight:700">Try the live demo</a> — password <b>ironclad</b></p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<p class="kicker">FAQ</p>
+<h2>Questions, answered</h2>
+<p class="lead"></p>
+<div class="faq">
+<details><summary>What exactly do I get for $49?</summary><p>The complete IRONCLAD Shopify theme as a zip file (ironclad.zip) plus a README with install steps, documentation and support links. Download is instant after checkout.</p></details>
+<details><summary>Can I see it before I buy?</summary><p>Yes — the <a href="https://testa-becdtl3e.myshopify.com" target="_blank" rel="noopener" style="color:var(--amber2)">live demo store</a> runs IRONCLAD with sample industrial products. Password: <b>ironclad</b>.</p></details>
+<details><summary>Do I need coding skills or extra apps?</summary><p>No. Upload the zip in Shopify, then customise logo, colours, menus and sections in the theme editor. Specs, SKU/stock, bulk tiers, quote and trade pages are built into the theme.</p></details>
+<details><summary>What does the licence cover?</summary><p>One Shopify store. You may customise the theme for your store. Redistribution, resale or sharing the theme files is not permitted. Running more than one store? Buy a licence per store.</p></details>
+<details><summary>Where do I get help?</summary><p>Start with the <a href="https://inlowprice.com/ironclad/docs/" style="color:var(--amber2)">documentation</a> — setup, sections, B2B settings and FAQ. Still stuck? Reach us via the <a href="https://inlowprice.com/ironclad/support/" style="color:var(--amber2)">support page</a>.</p></details>
+<details><summary>Is this a subscription?</summary><p>No. $49 is a one-time payment for the theme download and one-store licence.</p></details>
+</div>
+</div></section>
+
+<section class="final"><div class="wrap">
+<h2>Give your trade customers a store built for them.</h2>
+<p class="lead">IRONCLAD — $49, one-time. Demo it, download it, publish it today.</p>
+<div class="cta">
+<a class="btn btn-buy" href="https://payhip.com/b/fbdAh">Buy Now — $49</a>
+<a class="btn btn-ghost" href="https://testa-becdtl3e.myshopify.com" target="_blank" rel="noopener">▶ Live Demo (password: ironclad)</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+<span>© IRONCLAD by InLowPrice · Premium B2B Shopify theme</span>
+<span><a href="https://inlowprice.com/ironclad/docs/">Docs</a> · <a href="https://inlowprice.com/ironclad/support/">Support</a> · <a href="https://payhip.com/b/fbdAh">Buy — $49</a> · <a href="/">inlowprice.com</a></span>
+</div></footer>
 </body>
 </html>
